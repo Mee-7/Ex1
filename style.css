@@ -1,0 +1,26 @@
+:root {
+  --color-paper: #f5f8fc;
+  --color-surface: #ffffff;
+  --color-ink: #1e2a38;
+  --color-brand: #3b6ea5;
+  --color-accent: #5b8fc7;
+  --color-focus: #a8d0ff;
+}
+
+body {
+    background-color: var(--color-paper)
+    color: var(--color-ink)
+}
+
+h1 ,h2 {
+    color: var(--color-focus)
+}
+h3 {
+    color: var(--color-focus)
+}
+p {
+    color: var(--color-ink)
+}
+.first-p {
+    color: rgb(209, 199, 255);
+}
